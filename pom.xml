@@ -45,7 +45,7 @@
     </developer>
   </developers>
   <properties>
-    <monaco.version>0.18.1</monaco.version>
+    <monaco.version>0.58.0</monaco.version>
     <xwiki.extension.category>application</xwiki.extension.category>
     <xwiki.release.jira.skip>false</xwiki.release.jira.skip>
     <xwiki.issueManagement.system>jira</xwiki.issueManagement.system>
